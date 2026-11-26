@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenya RiftBloom Exports — Экспорт из Кении для русскоязычных рынков</title>
+  <meta name="description" content="Прямые поставки из Кении: свежие цветы, авокадо, фрукты, чай и кофе. Условия FOB и CIF для оптовых покупателей и дистрибьюторов." />
+  <style>
+    :root {
+      --bg: #f7faf8;
+      --surface: #ffffff;
+      --text: #16241d;
+      --muted: #52665c;
+      --primary: #1b6b43;
+      --primary-dark: #124d30;
+      --accent: #d9822b;
+      --border: #dce6e0;
+      --radius: 14px;
+      --shadow: 0 10px 28px rgba(22, 36, 29, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-lang {
+      font-size: 0.75rem;
+      background: #e7f3ec;
+      color: var(--primary-dark);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: #eef7f2;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 52px;
+      background: linear-gradient(135deg, #eaf5ef 0%, #f7faf8 55%, #fdf4e9 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+      line-height: 1.18;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+      color: var(--primary-dark);
+    }
+
+    .stat-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .stat-list li {
+      padding: 10px 12px;
+      background: var(--bg);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .stat-list strong {
+      display: block;
+      color: var(--text);
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 0;
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+      max-width: 680px;
+    }
+
+    .section-header h2 {
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: #fff4e8;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      width: fit-content;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .card ul {
+      list-style: none;
+      font-size: 0.88rem;
+      color: var(--text);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .card ul li::before {
+      content: "• ";
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    /* Logistics Box */
+    .terms-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .terms-item h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+    }
+
+    .terms-item p {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-box {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .contact-box h2 {
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+    }
+
+    .contact-box p {
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 580px;
+    }
+
+    .contact-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-light {
+      background: #fff;
+      color: var(--primary-dark);
+    }
+
+    .btn-light:hover {
+      background: #eef7f2;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: var(--surface);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .grid-3,
+      .terms-box {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span>Kenya RiftBloom Exports</span>
+        <span class="badge-lang">RU</span>
+      </a>
+      <nav>
+        <a href="#products">Продукция</a>
+        <a href="#logistics">Поставки и условия</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary">Запросить прайс</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Прямые поставки из Кении для <span>русскоязычных рынков</span></h1>
+        <p>
+          <strong>Kenya RiftBloom Exports</strong> работает с оптовыми покупателями, сетями дистрибуции и торговыми компаниями.
+          Обеспечиваем стабильное качество, экспортную документацию и отправку авиа- и морским транспортом.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Связаться с экспортным отделом</a>
+          <a href="#products" class="btn btn-outline">Смотреть категории</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Ключевые преимущества работы с нами</h3>
+        <ul class="stat-list">
+          <li>
+            <strong>Прямой источник в Кении</strong>
+            Работаем с проверенными фермами и переработчиками без лишних посредников.
+          </li>
+          <li>
+            <strong>Гибкие условия поставок</strong>
+            Подбираем спецификацию, фасовку и логистику под требования вашего рынка (FOB / CIF).
+          </li>
+          <li>
+            <strong>Коммуникация на русском и английском</strong>
+            Оперативно согласуем объемы, сезонность, сертификаты и отгрузку.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-header">
+        <h2>Экспортные категории</h2>
+        <p>
+          Ассортимент формируется под оптовые заказы и регулярные контракты. Уточняйте актуальную доступность и сезонные окна.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <span class="tag">Авиадоставка</span>
+            <h3>Кенийские цветы</h3>
+            <p>Свежесрезанные розы и сезонные цветы с соблюдением холодовой цепи от плантации до вылета.</p>
+          </div>
+          <ul>
+            <li>Калибровка по длине стебля и размеру бутона</li>
+            <li>Предпродажная подготовка и упаковка для авиаперевозок</li>
+            <li>Регулярные недельные партии</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="tag">Авиа / Море</span>
+            <h3>Авокадо и свежие фрукты</h3>
+            <p>Экспортные сорта авокадо (включая Hass) и свежая плодоовощная продукция по сезону.</p>
+          </div>
+          <ul>
+            <li>Сортировка по размеру и степени зрелости</li>
+            <li>Экспортная упаковка в гофрокороба</li>
+            <li>Фитосанитарное сопровождение партии</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="tag">Контейнерные партии</span>
+            <h3>Чай, кофе и агросырье</h3>
+            <p>Популярные кенийские позиции для оптовой торговли, обжарщиков, фасовщиков и дистрибьюторов.</p>
+          </div>
+          <ul>
+            <li>Различные грейды и профили партий</li>
+            <li>Удобная тара для дальних перевозок</li>
+            <li>Подготовка коммерческих образцов по запросу</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="logistics">
+    <div class="container">
+      <div class="section-header">
+        <h2>Условия экспорта и логистика</h2>
+        <p>Прозрачный процесс взаимодействия от первого запроса до отгрузки партии.</p>
+      </div>
+
+      <div class="terms-box">
+        <div class="terms-item">
+          <h3>Базисы поставок и транспорт</h3>
+          <p>
+            Организуем отгрузки на условиях <strong>FOB</strong> и <strong>CIF</strong>. Для скоропортящейся продукции используется авиалогистика из Найроби, для длительного хранения — морские контейнерные перевозки из порта Момбаса.
+          </p>
+        </div>
+        <div class="terms-item">
+          <h3>Документы и контроль качества</h3>
+          <p>
+            Каждая экспортная партия сопровождается стандартным пакетом документов для таможенного оформления и приемки в стране назначения (инвойс, упаковочный лист, сертификаты происхождения и фитосанитарные документы при необходимости).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h2>Готовы обсудить поставку?</h2>
+          <p>
+            Напишите нам интересующую позицию, примерный объем, город/порт назначения и желаемые сроки — подготовим коммерческое предложение.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <!-- Замените ссылки ниже на ваши реальные WhatsApp и Email -->
+          <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="btn btn-light">Написать в WhatsApp</a>
+          <a href="mailto:exports@kenyariftbloom.example" class="btn btn-outline" style="color:#fff;border-color:#fff;">Отправить Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Kenya RiftBloom Exports. Все права защищены.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
