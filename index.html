@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kenya RiftBloom Exports — Экспорт из Кении для русскоязычных рынков</title>
-  <meta name="description" content="Прямые поставки из Кении: свежие цветы, авокадо, фрукты, чай и кофе. Условия FOB и CIF для оптовых покупателей и дистрибьюторов." />
+  <meta name="description" content="Прямые поставки из Кении: свежие цветы, авокадо, ананасы и агропродукция. Условия FOB и CIF для оптовых покупателей и дистрибьюторов." />
   <style>
     :root {
       --bg: #f7faf8;
@@ -16,7 +16,7 @@
       --accent: #d9822b;
       --border: #dce6e0;
       --radius: 14px;
-      --shadow: 0 10px 28px rgba(22, 36, 29, 0.06);
+      --shadow: 0 10px 28px rgba(22, 36, 29, 0.07);
     }
 
     * {
@@ -37,8 +37,13 @@
       text-decoration: none;
     }
 
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
     .container {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -128,23 +133,22 @@
 
     /* Hero */
     .hero {
-      padding: 64px 0 52px;
+      padding: 56px 0 48px;
       background: linear-gradient(135deg, #eaf5ef 0%, #f7faf8 55%, #fdf4e9 100%);
       border-bottom: 1px solid var(--border);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.35fr 0.85fr;
+      grid-template-columns: 1.2fr 1fr;
       gap: 32px;
       align-items: center;
     }
 
     .hero h1 {
-      font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
       line-height: 1.18;
       margin-bottom: 16px;
-      color: var(--text);
     }
 
     .hero h1 span {
@@ -155,46 +159,57 @@
       font-size: 1.05rem;
       color: var(--muted);
       margin-bottom: 24px;
-      max-width: 620px;
+      max-width: 600px;
     }
 
     .hero-actions {
       display: flex;
       gap: 12px;
       flex-wrap: wrap;
+      margin-bottom: 24px;
     }
 
-    .hero-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow);
-    }
-
-    .hero-card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 14px;
-      color: var(--primary-dark);
-    }
-
-    .stat-list {
-      list-style: none;
+    .hero-highlights {
       display: grid;
+      grid-template-columns: repeat(3, 1fr);
       gap: 12px;
     }
 
-    .stat-list li {
-      padding: 10px 12px;
-      background: var(--bg);
-      border-radius: 10px;
+    .mini-stat {
+      background: var(--surface);
       border: 1px solid var(--border);
-      font-size: 0.92rem;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.85rem;
     }
 
-    .stat-list strong {
+    .mini-stat strong {
       display: block;
-      color: var(--text);
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+      margin-bottom: 2px;
+    }
+
+    .hero-visual {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      padding: 14px 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: var(--surface);
+      border-top: 1px solid var(--border);
     }
 
     /* Sections */
@@ -204,7 +219,7 @@
 
     .section-header {
       margin-bottom: 28px;
-      max-width: 680px;
+      max-width: 700px;
     }
 
     .section-header h2 {
@@ -219,18 +234,29 @@
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      gap: 22px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 22px;
+      overflow: hidden;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+
+    .card-img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      background: #e9efec;
+    }
+
+    .card-body {
+      padding: 20px 22px 14px;
     }
 
     .card .tag {
@@ -241,19 +267,19 @@
       background: #fff4e8;
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       width: fit-content;
     }
 
     .card h3 {
-      font-size: 1.15rem;
+      font-size: 1.18rem;
       margin-bottom: 8px;
     }
 
     .card p {
       font-size: 0.93rem;
       color: var(--muted);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .card ul {
@@ -261,7 +287,7 @@
       font-size: 0.88rem;
       color: var(--text);
       border-top: 1px solid var(--border);
-      padding-top: 12px;
+      padding: 12px 22px 20px;
       display: grid;
       gap: 6px;
     }
@@ -270,6 +296,34 @@
       content: "• ";
       color: var(--primary);
       font-weight: bold;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .gallery-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    .gallery-label {
+      padding: 10px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
     }
 
     /* Logistics Box */
@@ -314,7 +368,7 @@
     }
 
     .contact-box p {
-      color: rgba(255, 255, 255, 0.88);
+      color: rgba(255, 255, 255, 0.9);
       max-width: 580px;
     }
 
@@ -342,10 +396,21 @@
       background: var(--surface);
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 980px) {
       .hero-grid,
       .grid-3,
-      .terms-box {
+      .terms-box,
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero-grid,
+      .grid-3,
+      .terms-box,
+      .gallery-grid,
+      .hero-highlights {
         grid-template-columns: 1fr;
       }
     }
@@ -361,6 +426,7 @@
       </a>
       <nav>
         <a href="#products">Продукция</a>
+        <a href="#gallery">Фотообзор</a>
         <a href="#logistics">Поставки и условия</a>
         <a href="#contact">Контакты</a>
       </nav>
@@ -373,31 +439,34 @@
       <div>
         <h1>Прямые поставки из Кении для <span>русскоязычных рынков</span></h1>
         <p>
-          <strong>Kenya RiftBloom Exports</strong> работает с оптовыми покупателями, сетями дистрибуции и торговыми компаниями.
-          Обеспечиваем стабильное качество, экспортную документацию и отправку авиа- и морским транспортом.
+          <strong>Kenya RiftBloom Exports</strong> поставляет свежие кенийские цветы, авокадо, ананасы и сельхозпродукцию
+          для оптовых покупателей, импортёров и торговых компаний. Работаем напрямую с производителями и готовим экспортные партии под ваш рынок.
         </p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Связаться с экспортным отделом</a>
-          <a href="#products" class="btn btn-outline">Смотреть категории</a>
+          <a href="#products" class="btn btn-outline">Смотреть продукцию</a>
+        </div>
+        <div class="hero-highlights">
+          <div class="mini-stat">
+            <strong>FOB / CIF</strong>
+            Гибкие экспортные условия
+          </div>
+          <div class="mini-stat">
+            <strong>Авиа и море</strong>
+            Найроби и порт Момбаса
+          </div>
+          <div class="mini-stat">
+            <strong>RU / EN</strong>
+            Оперативная связь с байерами
+          </div>
         </div>
       </div>
 
-      <div class="hero-card">
-        <h3>Ключевые преимущества работы с нами</h3>
-        <ul class="stat-list">
-          <li>
-            <strong>Прямой источник в Кении</strong>
-            Работаем с проверенными фермами и переработчиками без лишних посредников.
-          </li>
-          <li>
-            <strong>Гибкие условия поставок</strong>
-            Подбираем спецификацию, фасовку и логистику под требования вашего рынка (FOB / CIF).
-          </li>
-          <li>
-            <strong>Коммуникация на русском и английском</strong>
-            Оперативно согласуем объемы, сезонность, сертификаты и отгрузку.
-          </li>
-        </ul>
+      <div class="hero-visual">
+        <img src="images/1000016424.png" alt="Kenya RiftBloom Exports — плантации и экспорт из Кении" />
+        <div class="hero-caption">
+          Бренд <strong>Kenya RiftBloom Exports</strong> — отборная продукция и фирменная экспортная маркировка.
+        </div>
       </div>
     </div>
   </section>
@@ -405,50 +474,103 @@
   <section id="products">
     <div class="container">
       <div class="section-header">
-        <h2>Экспортные категории</h2>
+        <h2>Основные экспортные направления</h2>
         <p>
-          Ассортимент формируется под оптовые заказы и регулярные контракты. Уточняйте актуальную доступность и сезонные окна.
+          Формируем оптовые партии под заказ, согласовываем калибровку, упаковку и сроки отгрузки.
         </p>
       </div>
 
       <div class="grid-3">
         <div class="card">
           <div>
-            <span class="tag">Авиадоставка</span>
-            <h3>Кенийские цветы</h3>
-            <p>Свежесрезанные розы и сезонные цветы с соблюдением холодовой цепи от плантации до вылета.</p>
+            <img src="images/1000030715.jpg" alt="Кенийские розы Kenya RiftBloom Exports" class="card-img" />
+            <div class="card-body">
+              <span class="tag">Авиадоставка</span>
+              <h3>Кенийские цветы</h3>
+              <p>Свежесрезанные розы и плантационная зелень с фирменными бирками и соблюдением холодовой цепи.</p>
+            </div>
           </div>
           <ul>
-            <li>Калибровка по длине стебля и размеру бутона</li>
-            <li>Предпродажная подготовка и упаковка для авиаперевозок</li>
-            <li>Регулярные недельные партии</li>
+            <li>Калибровка по длине стебля и бутону</li>
+            <li>Подготовка к авиаперевозкам</li>
+            <li>Регулярные недельные отгрузки</li>
           </ul>
         </div>
 
         <div class="card">
           <div>
-            <span class="tag">Авиа / Море</span>
-            <h3>Авокадо и свежие фрукты</h3>
-            <p>Экспортные сорта авокадо (включая Hass) и свежая плодоовощная продукция по сезону.</p>
+            <img src="images/1000030716.jpg" alt="Кенийское авокадо Kenya RiftBloom Exports" class="card-img" />
+            <div class="card-body">
+              <span class="tag">Авиа / Море</span>
+              <h3>Авокадо</h3>
+              <p>Отборное кенийское авокадо с плотной мякотью и экспортной сортировкой под оптовые закупки.</p>
+            </div>
           </div>
           <ul>
-            <li>Сортировка по размеру и степени зрелости</li>
-            <li>Экспортная упаковка в гофрокороба</li>
-            <li>Фитосанитарное сопровождение партии</li>
+            <li>Калибровка по размеру и зрелости</li>
+            <li>Экспортные короба для перевозки</li>
+            <li>Сопроводительные экспортные документы</li>
           </ul>
         </div>
 
         <div class="card">
           <div>
-            <span class="tag">Контейнерные партии</span>
-            <h3>Чай, кофе и агросырье</h3>
-            <p>Популярные кенийские позиции для оптовой торговли, обжарщиков, фасовщиков и дистрибьюторов.</p>
+            <img src="images/1000021212.jpg" alt="Ананасы в коробках Kenya Rift Bloom Exports" class="card-img" />
+            <div class="card-body">
+              <span class="tag">Оптовые партии</span>
+              <h3>Ананасы и фрукты</h3>
+              <p>Свежие ананасы в фирменных экспортных коробах <strong>Kenya Rift Bloom Exports</strong> для торговых сетей и рынков.</p>
+            </div>
           </div>
           <ul>
-            <li>Различные грейды и профили партий</li>
-            <li>Удобная тара для дальних перевозок</li>
-            <li>Подготовка коммерческих образцов по запросу</li>
+            <li>Удобная укладка в экспортную тару</li>
+            <li>Контроль качества перед отправкой</li>
+            <li>Расчёт объёма под контейнер или авиапартию</li>
           </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>Фотообзор продукции и хозяйств</h2>
+        <p>Реальные кадры цветов, фруктов и выращивания продукции в Кении.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/1000016418.jpg" alt="Розовый бутон кенийской розы" />
+          <div class="gallery-label">Розы — нежные оттенки</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/1000016417.jpg" alt="Красные розы в теплице" />
+          <div class="gallery-label">Розы — тепличная срезка</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/1000016428.jpg" alt="Спелые кенийские ананасы" />
+          <div class="gallery-label">Ананасы — свежий урожай</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/1000016412.jpg" alt="Разрез свежего авокадо" />
+          <div class="gallery-label">Авокадо — качество мякоти</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/1000016414.jpg" alt="Зелёные посадки в Кении" />
+          <div class="gallery-label">Поля и плантации</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/1000016413.jpg" alt="Зелёный стебель и листья крупным планом" />
+          <div class="gallery-label">Свежая зелень</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/1000030715.jpg" alt="Букет роз с биркой Kenya RiftBloom Exports" />
+          <div class="gallery-label">Фирменная бирка на цветах</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/1000030716.jpg" alt="Авокадо с биркой Kenya RiftBloom Exports" />
+          <div class="gallery-label">Фирменная бирка на авокадо</div>
         </div>
       </div>
     </div>
@@ -458,20 +580,20 @@
     <div class="container">
       <div class="section-header">
         <h2>Условия экспорта и логистика</h2>
-        <p>Прозрачный процесс взаимодействия от первого запроса до отгрузки партии.</p>
+        <p>Понятные этапы работы от запроса спецификации до получения груза покупателем.</p>
       </div>
 
       <div class="terms-box">
         <div class="terms-item">
-          <h3>Базисы поставок и транспорт</h3>
+          <h3>Базисы поставок и маршруты</h3>
           <p>
-            Организуем отгрузки на условиях <strong>FOB</strong> и <strong>CIF</strong>. Для скоропортящейся продукции используется авиалогистика из Найроби, для длительного хранения — морские контейнерные перевозки из порта Момбаса.
+            Работаем по условиям <strong>FOB</strong> и <strong>CIF</strong>. Авиаотправки выполняются через Найроби, морские контейнерные партии — через порт Момбаса с подбором оптимального способа доставки под товар и объём.
           </p>
         </div>
         <div class="terms-item">
-          <h3>Документы и контроль качества</h3>
+          <h3>Документы и сопровождение</h3>
           <p>
-            Каждая экспортная партия сопровождается стандартным пакетом документов для таможенного оформления и приемки в стране назначения (инвойс, упаковочный лист, сертификаты происхождения и фитосанитарные документы при необходимости).
+            Подготавливаем стандартный экспортный пакет документов (инвойс, упаковочный лист, сертификаты происхождения и фитосанитарные документы при необходимости) и остаёмся на связи на всех этапах сделки.
           </p>
         </div>
       </div>
@@ -482,9 +604,9 @@
     <div class="container">
       <div class="contact-box">
         <div>
-          <h2>Готовы обсудить поставку?</h2>
+          <h2>Нужен расчёт поставки или актуальный прайс?</h2>
           <p>
-            Напишите нам интересующую позицию, примерный объем, город/порт назначения и желаемые сроки — подготовим коммерческое предложение.
+            Укажите интересующую позицию (цветы, авокадо, ананасы и др.), объём, город или порт назначения и условия (FOB / CIF) — подготовим предложение.
           </p>
         </div>
         <div class="contact-actions">
